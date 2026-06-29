@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Error - Biblioteca</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container main-container fade-in">
+  <!-- Header con gradiente rojo para errores -->
+  <div class="header" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">
+    <h1>❌ Error en el Sistema</h1>
+    <div>
+      <a href="/" class="btn btn-light btn-custom">
+        <i class="bi bi-house"></i> Ir a Inicio
+      </a>
+    </div>
+  </div>
+
+  <div class="card-custom text-center py-5">
+    <!-- Icono grande de error -->
+    <div class="display-1 text-danger mb-4">
+      <i class="bi bi-exclamation-triangle-fill"></i>
+    </div>
+
+    <h3 class="mb-3">¡Ups! Algo salió mal</h3>
+
+    <!-- Mensaje de error dinámico -->
+    <div class="alert alert-danger mx-auto" style="max-width: 600px;" role="alert">
+      <i class="bi bi-info-circle"></i>
+      <span th:text="${error}">Mensaje de error detallado</span>
+    </div>
+
+    <p class="text-muted mt-3">
+      <small>
+        <i class="bi bi-lightbulb"></i>
+        Si el problema persiste, contacta al administrador del sistema.
+      </small>
+    </p>
+
+    <!-- Botones de acción -->
+    <div class="mt-4">
+      <a href="/" class="btn btn-primary-custom btn-custom">
+        <i class="bi bi-house"></i> Volver al Inicio
+      </a>
+      <button class="btn btn-secondary btn-custom" onclick="history.back()">
+        <i class="bi bi-arrow-left"></i> Volver Atrás
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

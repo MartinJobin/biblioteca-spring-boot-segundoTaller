@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca - Sistema de Gestión</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container main-container fade-in">
+  <div class="header">
+    <h1>📚 Sistema de Gestión Bibliotecaria</h1>
+    <div>
+      <a href="/autores" class="btn btn-primary-custom btn-custom">👤 Autores</a>
+      <a href="/libros" class="btn btn-primary-custom btn-custom">📖 Libros</a>
+      <a href="/categorias" class="btn btn-primary-custom btn-custom">🏷️ Categorías</a>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card-custom text-center">
+        <div class="card-body">
+          <h2 class="display-1">👤</h2>
+          <h3>Gestión de Autores</h3>
+          <p>Administra la información de todos los autores registrados</p>
+          <a href="/autores" class="btn btn-success-custom btn-custom">Ir a Autores</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card-custom text-center">
+        <div class="card-body">
+          <h2 class="display-1">📖</h2>
+          <h3>Gestión de Libros</h3>
+          <p>Administra el catálogo completo de libros disponibles</p>
+          <a href="/libros" class="btn btn-success-custom btn-custom">Ir a Libros</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card-custom text-center">
+        <div class="card-body">
+          <h2 class="display-1">🏷️</h2>
+          <h3>Gestión de Categorías</h3>
+          <p>Organiza los libros por categorías y géneros</p>
+          <a href="/categorias" class="btn btn-success-custom btn-custom">Ir a Categorías</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
